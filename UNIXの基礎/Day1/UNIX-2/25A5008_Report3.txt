@@ -1,0 +1,2 @@
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line

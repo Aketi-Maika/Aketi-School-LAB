@@ -1,0 +1,10 @@
+total 52
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex   543 Nov 30 10:16 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3

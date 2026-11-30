@@ -1,0 +1,2372 @@
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+unix-ex@DESKTOP-LRND6H7:~$ sudo su-
+[sudo] password for unix-ex:
+sudo: a password is required
+unix-ex@DESKTOP-LRND6H7:~$ rm -r *
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 16
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 20
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ cd
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 20
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ mkdir report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 24
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:19 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:19 report3
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot create regular file '/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp /home/25A5008_Report1.txt /home/report3/25A5008_Report2.txt
+cp: cannot stat '/home/25A5008_Report1.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /home/report3/25A5008_Report2.txt
+cp: cannot create regular file '/home/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp /25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot stat '/25A5008_Report1.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot create regular file '/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt 25A5008_Report2.txt | mv 25A5008_Report2.txt report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 24
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:21 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ cd report
+-bash: cd: report: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cd report3
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -al
+total 12
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 .
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:21 ..
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:21 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5006_Report2.txt
+cat: 25A5006_Report2.txt: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5008_Report2.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~/report3$ cd
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ cat  25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 28
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:25 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex  130 Nov 30 09:25 25A5008_Sorta.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ man | gerp -i ls
+What manual page do you want?
+For example, try 'man man'.
+man man
+Command 'gerp' not found, did you mean:
+  command 'grep' from deb grep (3.7-1build1)
+Try: sudo apt install <deb name>
+unix-ex@DESKTOP-LRND6H7:~$ man man
+unix-ex@DESKTOP-LRND6H7:~$ man ls
+unix-ex@DESKTOP-LRND6H7:~$ man grep
+unix-ex@DESKTOP-LRND6H7:~$ man grep | grep and
+GREP(1)                        User Commands                       GREP(1)
+       patterns separated by newline characters, and grep prints each line
+       grep is used in a shell command.
+       A FILE of “-” stands for standard input.   If  no  FILE  is  given,
+       recursive  searches examine the working directory, and nonrecursive
+       searches read standard input.
+       In addition, the variant programs egrep, fgrep and  rgrep  are  the
+       same   as  grep -E,  grep -F,  and  grep -r,  respectively.   These
+       --help Output a usage message and exit.
+              Output the version number of grep and exit.
+              -z  (--null-data)  option,  and  grep   -P   may   warn   of
+              contains zero patterns, and therefore matches nothing.
+              Ignore case distinctions in patterns and input data, so that
+              Do not ignore case distinctions in patterns and input  data.
+              and the underscore.  This option has no effect if -x is also
+              parenthesizing the pattern and then surrounding  it  with  ^
+              and $.
+              context lines, file names, line numbers, byte  offsets,  and
+              separators  (for  fields  and  groups of context lines) with
+              is standard input from a  regular  file,  and  NUM  matching
+              lines  are  output,  grep ensures that the standard input is
+              Quiet; do not  write  anything  to  standard  output.   Exit
+              default when there is only one file (or only standard input)
+              Display input actually coming from standard input  as  input
+              coming  from  file  LABEL.   This can be useful for commands
+              output to the actual content: -H,-n, and -b.   In  order  to
+              number  and  byte  offset  (if  present)  to be printed in a
+              with commands like find -print0, perl -0, sort -z, and xargs
+              --only-matching  option, this has no effect and a warning is
+              --only-matching  option, this has no effect and a warning is
+              and a warning is given.
+   File and Directory Selection
+              By default, TYPE is binary, and grep suppresses output after
+              null  input binary data is discovered, and suppresses output
+              can  have nasty side effects if the output is a terminal and
+              if the terminal driver interprets some of  it  as  commands.
+              On  the  other hand, when reading files whose text encodings
+              only if they are on the command line.  This is equivalent to
+              Skip  any  command-line file with a name suffix that matches
+              last slash.  A pattern can use *, ?, and [...] as wildcards,
+              and \ to quote a wildcard or backslash character literally.
+              Skip any command-line directory  with  a  name  suffix  that
+              contradictory --include and --exclude options are given, the
+              symbolic  links  only if they are on the command line.  Note
+              that if no file  operand  is  given,  B<grep>  searches  the
+              Treat the file(s) as binary.  By default, under  MS-DOS  and
+              ^  and  $  work  correctly).   Specifying  -U overrules this
+              guesswork, causing all files to be read and  passed  to  the
+              platforms other than MS-DOS and MS-Windows.
+              Treat input and output data  as  sequences  of  lines,  each
+              be used with commands like sort -z to process arbitrary file
+       grep  understands  three  different  versions of regular expression
+       syntax: “basic” (BRE), “extended” (ERE) and “perl” (PCRE).  In  GNU
+       basic and  extended  syntaxes.   In  other  implementations,  basic
+       regular  expressions  give  additional   functionality,   and   are
+       documented in B<pcresyntax>(3) and B<pcrepattern>(3), but work only
+       and digits, are regular expressions  that  match  themselves.   Any
+   Character Classes and Bracket Expressions
+       A  bracket  expression is a list of characters enclosed by [ and ].
+       locale's collating sequence and character set.  For example, in the
+       characters  in  dictionary  order,  and  in  these locales [a-d] is
+       and they are [:alnum:], [:alpha:], [:blank:], [:cntrl:], [:digit:],
+       and [:xdigit:].  For example, [[:alnum:]] means the character class
+       of numbers and letters in the current locale.  In the C locale  and
+       symbolic  names,  and  must be included in addition to the brackets
+       The caret  ^  and  the  dollar  sign  $  are  meta-characters  that
+       respectively  match  the empty string at the beginning and end of a
+   The Backslash Character and Special Expressions
+       The symbols \< and \> respectively match the empty  string  at  the
+       beginning  and  end  of  a  word.   The symbol \b matches the empty
+       string at the edge of a word,  and  \B  matches  the  empty  string
+       synonym for [_[:alnum:]] and \W is a synonym for [^_[:alnum:]].
+       ?      The preceding item is optional and matched at most once.
+       parentheses   to   override  these  precedence  rules  and  form  a
+   Back-references and Subexpressions
+       In basic regular expressions the meta-characters ?, +, {, |, (, and
+       \?, \+, \{, \|, \(, and \).
+       were  selected,  and 2 if an error occurred.  However, if the -q or
+       --quiet or --silent is used and a line is selected, the exit status
+       shell command locale -a lists locales that are currently available.
+              but still supported.  The mt, ms,  and  mc  capabilities  of
+              matching  line  (a  selected  line  when the -v command-line
+              Specifies the colors and other attributes used to  highlight
+              rv  and  ne  boolean  capabilities  omitted  (i.e.,  false).
+                     matching lines when the  -v  command-line  option  is
+                     If however the  boolean  rv  capability  and  the  -v
+                     command-line option are both specified, it applies to
+                     matching lines when the  -v  command-line  option  is
+                     however the boolean rv capability and the -v command-
+                     the sl= and cx= capabilities when the -v command-line
+                     command-line option is omitted,  or  a  context  line
+                     setting both ms= and mc= at once to the  same  value.
+                     command-line option is omitted.)  The effect  of  the
+                     command-line option is specified.)  The effect of the
+                     line fields, (-),  and  between  groups  of  adjacent
+              omitted  (i.e.,  false)  by  default  and  become  true when
+              permitted values and their meaning as character  attributes.
+              representation and  can  be  concatenated  with  semicolons.
+              to 38;5;255 for  88-color  and  256-color  modes  foreground
+              colors,  and  48;5;0  to 48;5;255 for 88-color and 256-color
+              and every byte is a valid character.
+              the  operand  list  and are treated as options.  Also, POSIX
+              the  ith operand of grep to be an option, even if it appears
+              for  each command it runs, specifying which operands are the
+              results of file name wildcard expansion and therefore should
+              with the GNU C library, and only when POSIXLY_CORRECT is not
+       and                 a                  bug                  tracker
+       pressions require exponential time and space, and may cause grep to
+       Back-references are very slow, and may require exponential time.
+       The following example outputs the location and contents of any line
+       containing “f” and ending in “.c”, within all files in the  current
+       directory  whose  names contain “g” and end in “.h”.  The -n option
+       starting  with  “-”  as  file names not options, and the empty file
+         argmatch.h:1:/* definitions and prototypes for argmatch.c
+       available.  If the info and grep programs are properly installed at
+       your site, the command
+unix-ex@DESKTOP-LRND6H7:~$ man grep | grep ^and
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep mma
+LS(1)                          User Commands                         LS(1)
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -m     fill width with a comma separated list of entries
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep -e mma -e rma -e lma -e uma | grep $e
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                                                                 User Commands                                                                LS(1)
+       List information about the FILEs (the current directory by default).  Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.
+              with -l, scale sizes by SIZE when printing them; e.g., '--block-size=M'; see SIZE format below
+       -c     with  -lt:  sort  by, and show, ctime (time of last modification of file status information); with -l: show ctime and sort by name; other‐
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show information for the file the link references rather than for the link itself
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       standard output is connected to a terminal.  The LS_COLORS environment variable can change the settings.  Use the dircolors command to set it.
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3.txt
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 36
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:33 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex   20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex  137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex  130 Nov 30 09:25 25A5008_Sorta.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3_2.txt
+man ls | grep $e -e mma -e rma -e lma -e uma
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3_2.txt
+man ls | grep $e -e mma -e rma -e lma -e uma
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_cmd-log.txt
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+unix-ex@DESKTOP-LRND6H7:~$ sudo su-
+[sudo] password for unix-ex:
+sudo: a password is required
+unix-ex@DESKTOP-LRND6H7:~$ rm -r *
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 16
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 20
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ cd
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 20
+drwxr-x--- 3 unix-ex unix-ex 4096 Nov 30 09:17 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ mkdir report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 24
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:19 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:19 report3
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot create regular file '/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp /home/25A5008_Report1.txt /home/report3/25A5008_Report2.txt
+cp: cannot stat '/home/25A5008_Report1.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /home/report3/25A5008_Report2.txt
+cp: cannot create regular file '/home/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp /25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot stat '/25A5008_Report1.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3/25A5008_Report2.txt
+cp: cannot create regular file '/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt 25A5008_Report2.txt | mv 25A5008_Report2.txt report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 24
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:21 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ cd report
+-bash: cd: report: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cd report3
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -al
+total 12
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 .
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:21 ..
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:21 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5006_Report2.txt
+cat: 25A5006_Report2.txt: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5008_Report2.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~/report3$ cd
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ cat  25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+total 8
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 28
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:25 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex  130 Nov 30 09:25 25A5008_Sorta.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ man | gerp -i ls
+What manual page do you want?
+For example, try 'man man'.
+man man
+Command 'gerp' not found, did you mean:
+  command 'grep' from deb grep (3.7-1build1)
+Try: sudo apt install <deb name>
+unix-ex@DESKTOP-LRND6H7:~$ man man
+unix-ex@DESKTOP-LRND6H7:~$ man ls
+unix-ex@DESKTOP-LRND6H7:~$ man grep
+unix-ex@DESKTOP-LRND6H7:~$ man grep | grep and
+GREP(1)                        User Commands                       GREP(1)
+       patterns separated by newline characters, and grep prints each line
+       grep is used in a shell command.
+       A FILE of “-” stands for standard input.   If  no  FILE  is  given,
+       recursive  searches examine the working directory, and nonrecursive
+       searches read standard input.
+       In addition, the variant programs egrep, fgrep and  rgrep  are  the
+       same   as  grep -E,  grep -F,  and  grep -r,  respectively.   These
+       --help Output a usage message and exit.
+              Output the version number of grep and exit.
+              -z  (--null-data)  option,  and  grep   -P   may   warn   of
+              contains zero patterns, and therefore matches nothing.
+              Ignore case distinctions in patterns and input data, so that
+              Do not ignore case distinctions in patterns and input  data.
+              and the underscore.  This option has no effect if -x is also
+              parenthesizing the pattern and then surrounding  it  with  ^
+              and $.
+              context lines, file names, line numbers, byte  offsets,  and
+              separators  (for  fields  and  groups of context lines) with
+              is standard input from a  regular  file,  and  NUM  matching
+              lines  are  output,  grep ensures that the standard input is
+              Quiet; do not  write  anything  to  standard  output.   Exit
+              default when there is only one file (or only standard input)
+              Display input actually coming from standard input  as  input
+              coming  from  file  LABEL.   This can be useful for commands
+              output to the actual content: -H,-n, and -b.   In  order  to
+              number  and  byte  offset  (if  present)  to be printed in a
+              with commands like find -print0, perl -0, sort -z, and xargs
+              --only-matching  option, this has no effect and a warning is
+              --only-matching  option, this has no effect and a warning is
+              and a warning is given.
+   File and Directory Selection
+              By default, TYPE is binary, and grep suppresses output after
+              null  input binary data is discovered, and suppresses output
+              can  have nasty side effects if the output is a terminal and
+              if the terminal driver interprets some of  it  as  commands.
+              On  the  other hand, when reading files whose text encodings
+              only if they are on the command line.  This is equivalent to
+              Skip  any  command-line file with a name suffix that matches
+              last slash.  A pattern can use *, ?, and [...] as wildcards,
+              and \ to quote a wildcard or backslash character literally.
+              Skip any command-line directory  with  a  name  suffix  that
+              contradictory --include and --exclude options are given, the
+              symbolic  links  only if they are on the command line.  Note
+              that if no file  operand  is  given,  B<grep>  searches  the
+              Treat the file(s) as binary.  By default, under  MS-DOS  and
+              ^  and  $  work  correctly).   Specifying  -U overrules this
+              guesswork, causing all files to be read and  passed  to  the
+              platforms other than MS-DOS and MS-Windows.
+              Treat input and output data  as  sequences  of  lines,  each
+              be used with commands like sort -z to process arbitrary file
+       grep  understands  three  different  versions of regular expression
+       syntax: “basic” (BRE), “extended” (ERE) and “perl” (PCRE).  In  GNU
+       basic and  extended  syntaxes.   In  other  implementations,  basic
+       regular  expressions  give  additional   functionality,   and   are
+       documented in B<pcresyntax>(3) and B<pcrepattern>(3), but work only
+       and digits, are regular expressions  that  match  themselves.   Any
+   Character Classes and Bracket Expressions
+       A  bracket  expression is a list of characters enclosed by [ and ].
+       locale's collating sequence and character set.  For example, in the
+       characters  in  dictionary  order,  and  in  these locales [a-d] is
+       and they are [:alnum:], [:alpha:], [:blank:], [:cntrl:], [:digit:],
+       and [:xdigit:].  For example, [[:alnum:]] means the character class
+       of numbers and letters in the current locale.  In the C locale  and
+       symbolic  names,  and  must be included in addition to the brackets
+       The caret  ^  and  the  dollar  sign  $  are  meta-characters  that
+       respectively  match  the empty string at the beginning and end of a
+   The Backslash Character and Special Expressions
+       The symbols \< and \> respectively match the empty  string  at  the
+       beginning  and  end  of  a  word.   The symbol \b matches the empty
+       string at the edge of a word,  and  \B  matches  the  empty  string
+       synonym for [_[:alnum:]] and \W is a synonym for [^_[:alnum:]].
+       ?      The preceding item is optional and matched at most once.
+       parentheses   to   override  these  precedence  rules  and  form  a
+   Back-references and Subexpressions
+       In basic regular expressions the meta-characters ?, +, {, |, (, and
+       \?, \+, \{, \|, \(, and \).
+       were  selected,  and 2 if an error occurred.  However, if the -q or
+       --quiet or --silent is used and a line is selected, the exit status
+       shell command locale -a lists locales that are currently available.
+              but still supported.  The mt, ms,  and  mc  capabilities  of
+              matching  line  (a  selected  line  when the -v command-line
+              Specifies the colors and other attributes used to  highlight
+              rv  and  ne  boolean  capabilities  omitted  (i.e.,  false).
+                     matching lines when the  -v  command-line  option  is
+                     If however the  boolean  rv  capability  and  the  -v
+                     command-line option are both specified, it applies to
+                     matching lines when the  -v  command-line  option  is
+                     however the boolean rv capability and the -v command-
+                     the sl= and cx= capabilities when the -v command-line
+                     command-line option is omitted,  or  a  context  line
+                     setting both ms= and mc= at once to the  same  value.
+                     command-line option is omitted.)  The effect  of  the
+                     command-line option is specified.)  The effect of the
+                     line fields, (-),  and  between  groups  of  adjacent
+              omitted  (i.e.,  false)  by  default  and  become  true when
+              permitted values and their meaning as character  attributes.
+              representation and  can  be  concatenated  with  semicolons.
+              to 38;5;255 for  88-color  and  256-color  modes  foreground
+              colors,  and  48;5;0  to 48;5;255 for 88-color and 256-color
+              and every byte is a valid character.
+              the  operand  list  and are treated as options.  Also, POSIX
+              the  ith operand of grep to be an option, even if it appears
+              for  each command it runs, specifying which operands are the
+              results of file name wildcard expansion and therefore should
+              with the GNU C library, and only when POSIXLY_CORRECT is not
+       and                 a                  bug                  tracker
+       pressions require exponential time and space, and may cause grep to
+       Back-references are very slow, and may require exponential time.
+       The following example outputs the location and contents of any line
+       containing “f” and ending in “.c”, within all files in the  current
+       directory  whose  names contain “g” and end in “.h”.  The -n option
+       starting  with  “-”  as  file names not options, and the empty file
+         argmatch.h:1:/* definitions and prototypes for argmatch.c
+       available.  If the info and grep programs are properly installed at
+       your site, the command
+unix-ex@DESKTOP-LRND6H7:~$ man grep | grep ^and
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep mma
+LS(1)                          User Commands                         LS(1)
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -m     fill width with a comma separated list of entries
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep -e mma -e rma -e lma -e uma | grep $e
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                                                                 User Commands                                                                LS(1)
+       List information about the FILEs (the current directory by default).  Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.
+              with -l, scale sizes by SIZE when printing them; e.g., '--block-size=M'; see SIZE format below
+       -c     with  -lt:  sort  by, and show, ctime (time of last modification of file status information); with -l: show ctime and sort by name; other‐
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show information for the file the link references rather than for the link itself
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       standard output is connected to a terminal.  The LS_COLORS environment variable can change the settings.  Use the dircolors command to set it.
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3.txt
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 36
+drwxr-x--- 4 unix-ex unix-ex 4096 Nov 30 09:33 .
+drwxr-xr-x 3 root    root    4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex  750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex 4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex   20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex    0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex   23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex  137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex  130 Nov 30 09:25 25A5008_Sorta.txt
+drwxr-xr-x 2 unix-ex unix-ex 4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep $e -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3_2.txt
+man ls | grep $e -e mma -e rma -e lma -e uma
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3_2.txt
+man ls | grep $e -e mma -e rma -e lma -e uma
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 64
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:35 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 64
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:35 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:21 report3
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt 25A5008_Report1-2.txt | mv 25A5008_Report1-2.txt report3
+mv: cannot stat '25A5008_Report1-2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt 25A5008_Report1-2.txt | mv
+ 25A5008_Report1-2.txt report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 64
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:44 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:44 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:21 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ mr /report3/25A5008_Report2.txt
+Command 'mr' not found, but can be installed with:
+sudo apt install myrepos
+unix-ex@DESKTOP-LRND6H7:~$ rm /report3/25A5008_Report2.txt
+rm: cannot remove '/report3/25A5008_Report2.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:21 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ cd report3
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:21 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ mr 25A5008_Report2.txt
+Command 'mr' not found, but can be installed with:
+sudo apt install myrepos
+unix-ex@DESKTOP-LRND6H7:~/report3$ rm 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5008_Roprt2.txt
+cat: 25A5008_Roprt2.txt: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat > 25A5008_Roprt2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex  23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 116 Nov 30 09:46 25A5008_Roprt2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cat 25A5008_Roprt2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:44 25A5008_Report1-2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l | sort -r
+total 8
+-rw-r--r-- 1 unix-ex unix-ex 116 Nov 30 09:46 25A5008_Roprt2.txt
+-rw-r--r-- 1 unix-ex unix-ex  23 Nov 30 09:44 25A5008_Report1-2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex  23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 116 Nov 30 09:46 25A5008_Roprt2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cd
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -r
+total 44
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Sorta.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -r
+total 44
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 64
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:44 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat  25A5008_Sorta.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -r
+total 44
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   130 Nov 30 09:25 25A5008_Sorta.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ mv 25A5008_Sorta.txt 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 64
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:49 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:46 report3
+unix-ex@DESKTOP-LRND6H7:~$ cd report3
+unix-ex@DESKTOP-LRND6H7:~/report3$ ls -l
+total 8
+-rw-r--r-- 1 unix-ex unix-ex  23 Nov 30 09:44 25A5008_Report1-2.txt
+-rw-r--r-- 1 unix-ex unix-ex 116 Nov 30 09:46 25A5008_Roprt2.txt
+unix-ex@DESKTOP-LRND6H7:~/report3$ cd
+unix-ex@DESKTOP-LRND6H7:~$ rm report3
+rm: cannot remove 'report3': Is a directory
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:53 report3
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3/25A5008_Report1.txt
+cp: cannot create regular file '/report3/25A5008_Report1.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt /report3
+cp: cannot create regular file '/report3': Permission denied
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5008_Report1.txt report3
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:54 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat /repot3/25A5008_Report1.txt
+cat: /repot3/25A5008_Report1.txt: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cat /report3/25A5008_Report1.txt
+cat: /report3/25A5008_Report1.txt: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cat report3/25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:54 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat report3/25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:54 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   223 Nov 30 09:56 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat report3/25A5008_Report1.txt
+25A5008
+Keito Ishikura
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 -l
+total 4
+-rw-r--r-- 1 unix-ex unix-ex 23 Nov 30 09:54 25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ ls report3
+25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls report3 >25A5006_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 72
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 09:59 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5006_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex   223 Nov 30 09:56 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5006_Report2.txt
+25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ cp 25A5006_Report2.txt 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 72
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 10:01 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5006_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 10:01 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ mv 25A5006_Report2.txt 25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 68
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 10:02 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report2.txt
+25A5008_Report1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -r
+report3              25A5008_Report3_2.txt  25A5008_Report1.txt
+25A5008_cmd-log.txt  25A5008_Report3.txt
+25A5008_Sort1.txt    25A5008_Report2.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -n
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -n -k
+sort: option requires an argument -- 'k'
+Try 'sort --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -n -k 2
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   886 Nov 30 09:48 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt | sort -n -k 2
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:05 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ]ls -l
+Command ']ls' not found, did you mean:
+  command 'rls' from snap rustup (1.29.2)
+  command 'bls' from deb bacula-sd (9.6.7-5~22.04.1)
+  command 'jls' from deb sleuthkit (4.11.1+dfsg-1)
+  command 'ols' from deb speech-tools (1:2.5.0-12)
+  command 'ils' from deb sleuthkit (4.11.1+dfsg-1)
+  command 'als' from deb atool (0.39.0-11)
+  command 'hls' from deb hfsutils (3.2.6-15build2)
+  command 'fls' from deb sleuthkit (4.11.1+dfsg-1)
+  command 'ls' from deb coreutils (8.32-4.1ubuntu1.3)
+See 'snap info <snapname>' for additional versions.
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 68
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 10:02 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   473 Nov 30 10:05 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:05 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt | sort -n -k 2 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:06 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt | sort -n -k 5 25A5008_S
+ort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:07 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt | sort -n -k 4 25A5008_S
+ort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:07 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:07 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 44
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:07 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt | sort -n -k 4 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 44
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:09 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txtsort -n -k 4 25A5008_Sort
+1.txt
+ls: cannot access '4': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:10 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt > 25A5008_Sort2.tx
+t
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 76
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 10:10 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 09:28 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   543 Nov 30 10:10 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   543 Nov 30 10:10 25A5008_Sort2.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:10 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Sort2.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:10 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt > 25A5008_Sort1.tx
+t
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt >25A5008_Sort1.txt
+
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:12 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:12 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ tail 25A5008_Sort1.txt
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:12 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:12 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ tail 25A5008_Sort1.txt | sort -n -k 4 25A5008_Sort1.txt >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ tail 25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:14 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -n -k 4 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:14 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 48
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+total 48
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:14 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | sort -n -k 4 ls -l >25A5008_Sort1.txt
+sort: invalid option -- 'l'
+Try 'sort --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 |ls -l >25A5008_Sort1.txt
+^C
+unix-ex@DESKTOP-LRND6H7:~$ ls -l 25A5008_Sort0.txt
+ls: cannot access '25A5008_Sort0.txt': No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ ls -l >25A5008_Sort0.txt
+unix-ex@DESKTOP-LRND6H7:~$ sort -n -k 4 25A5008_Sort0.txt >25A5008_Sort1.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex   137 Nov 30 09:33 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex   543 Nov 30 10:16 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+total 52
+unix-ex@DESKTOP-LRND6H7:~$ man ls
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep mma
+LS(1)                          User Commands                         LS(1)
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -m     fill width with a comma separated list of entries
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma
+LS(1)                          User Commands                         LS(1)
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -m     fill width with a comma separated list of entries
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma -e uma
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man grep | grep -i e
+GREP(1)                        User Commands                       GREP(1)
+NAME
+       grep, egrep, fgrep, rgrep - print lines that match patterns
+       grep [OPTION...] PATTERNS [FILE...]
+       grep [OPTION...] -e PATTERNS ... [FILE...]
+       grep [OPTION...] -f PATTERN_FILE ... [FILE...]
+DESCRIPTION
+       grep  searches  for PATTERNS in each FILE.  PATTERNS is one or more
+       patterns separated by newline characters, and grep prints each line
+       that  matches  a pattern.  Typically PATTERNS should be quoted when
+       grep is used in a shell command.
+       A FILE of “-” stands for standard input.   If  no  FILE  is  given,
+       recursive  searches examine the working directory, and nonrecursive
+       searches read standard input.
+       In addition, the variant programs egrep, fgrep and  rgrep  are  the
+       same   as  grep -E,  grep -F,  and  grep -r,  respectively.   These
+       variants  are   deprecated,   but   are   provided   for   backward
+   Generic Program Information
+       --help Output a usage message and exit.
+       -V, --version
+              Output the version number of grep and exit.
+   Pattern Syntax
+       -E, --extended-regexp
+              Interpret  PATTERNS  as  extended regular expressions (EREs,
+              see below).
+       -F, --fixed-strings
+              Interpret   PATTERNS   as   fixed   strings,   not   regular
+              expressions.
+       -G, --basic-regexp
+              Interpret  PATTERNS  as basic regular expressions (BREs, see
+              below).  This is the default.
+       -P, --perl-regexp
+              Interpret I<PATTERNS> as Perl-compatible regular expressions
+              (PCREs).  This option is experimental when combined with the
+              -z  (--null-data)  option,  and  grep   -P   may   warn   of
+              unimplemented features.
+       -e PATTERNS, --regexp=PATTERNS
+              Use  PATTERNS  as  the  patterns.   If  this  option is used
+              multiple times or is combined with the -f  (--file)  option,
+              search  for  all patterns given.  This option can be used to
+              protect a pattern beginning with “-”.
+       -f FILE, --file=FILE
+              Obtain patterns from FILE, one per line.  If this option  is
+              used  multiple  times  or is combined with the -e (--regexp)
+              option, search for  all  patterns  given.   The  empty  file
+              contains zero patterns, and therefore matches nothing.
+       -i, --ignore-case
+              Ignore case distinctions in patterns and input data, so that
+              characters that differ only in case match each other.
+       --no-ignore-case
+              Do not ignore case distinctions in patterns and input  data.
+              This  is  the default.  This option is useful for passing to
+              shell scripts that already use -i,  to  cancel  its  effects
+              because the two options override each other.
+       -v, --invert-match
+              Invert the sense of matching, to select non-matching lines.
+       -w, --word-regexp
+              Select  only  those lines containing matches that form whole
+              words.  The test is that the matching substring must  either
+              be  at  the beginning of the line, or preceded by a non-word
+              constituent character.  Similarly, it must be either at  the
+              end  of  the  line  or  followed  by  a non-word constituent
+              character.  Word-constituent characters are letters, digits,
+              and the underscore.  This option has no effect if -x is also
+              specified.
+       -x, --line-regexp
+              Select only those matches that exactly match the whole line.
+              For   a   regular   expression   pattern,   this   is   like
+              parenthesizing the pattern and then surrounding  it  with  ^
+       -y     Obsolete synonym for -i.
+   General Output Control
+              Suppress  normal  output;  instead print a count of matching
+              lines for each input  file.   With  the  -v,  --invert-match
+              option (see below), count non-matching lines.
+       --color[=WHEN], --colour[=WHEN]
+              Surround  the  matched  (non-empty) strings, matching lines,
+              context lines, file names, line numbers, byte  offsets,  and
+              separators  (for  fields  and  groups of context lines) with
+              escape sequences to display them in color on  the  terminal.
+              The   colors   are   defined  by  the  environment  variable
+              GREP_COLORS.  The deprecated environment variable GREP_COLOR
+              is  still supported, but its setting does not have priority.
+              WHEN is never, always, or auto.
+       -L, --files-without-match
+              Suppress normal output; instead print the name of each input
+              file from which no output would normally have been printed.
+       -l, --files-with-matches
+              Suppress normal output; instead print the name of each input
+              file from which output would  normally  have  been  printed.
+              Scanning each input file stops upon first match.
+              Stop  reading a file after NUM matching lines.  If the input
+              is standard input from a  regular  file,  and  NUM  matching
+              lines  are  output,  grep ensures that the standard input is
+              positioned to just  after  the  last  matching  line  before
+              exiting,  regardless  of  the  presence  of trailing context
+              lines.  This enables a calling process to resume  a  search.
+              When  grep  stops  after  NUM matching lines, it outputs any
+              trailing context lines.  When the -c or  --count  option  is
+              also  used,  grep  does not output a count greater than NUM.
+              When the -v or --invert-match  option  is  also  used,  grep
+              stops after outputting NUM non-matching lines.
+              Print only the matched (non-empty) parts of a matching line,
+              with each such part on a separate output line.
+       -q, --quiet, --silent
+              Quiet; do not  write  anything  to  standard  output.   Exit
+              immediately  with zero status if any match is found, even if
+              an error was detected.  Also see  the  -s  or  --no-messages
+       -s, --no-messages
+              Suppress  error  messages  about  nonexistent  or unreadable
+              files.
+   Output Line Prefix Control
+       -b, --byte-offset
+              Print the 0-based byte offset within the input  file  before
+              each  line of output.  If -o (--only-matching) is specified,
+              print the offset of the matching part itself.
+       -H, --with-filename
+              Print the file name for each match.   This  is  the  default
+              when  there  is more than one file to search.  This is a GNU
+              extension.
+       -h, --no-filename
+              Suppress the prefixing of file names on output.  This is the
+              default when there is only one file (or only standard input)
+              to search.
+       --label=LABEL
+              coming  from  file  LABEL.   This can be useful for commands
+              that transform a file's  contents  before  searching,  e.g.,
+              gzip  -cd  foo.gz | grep --label=foo -H 'some pattern'.  See
+              also the -H option.
+       -n, --line-number
+              Prefix each line of output  with  the  1-based  line  number
+              within its input file.
+              Make  sure  that  the first character of actual line content
+              lies on a tab stop, so that  the  alignment  of  tabs  looks
+              normal.   This  is  useful  with  options  that prefix their
+              output to the actual content: -H,-n, and -b.   In  order  to
+              improve  the  probability that lines from a single file will
+              all start at the same column,  this  also  causes  the  line
+              number  and  byte  offset  (if  present)  to be printed in a
+              minimum size field width.
+              Output a zero byte (the ASCII NUL character) instead of  the
+              character  that  normally follows a file name.  For example,
+              grep -lZ outputs a zero byte after each file name instead of
+              the   usual   newline.    This   option   makes  the  output
+              unambiguous, even in the presence of file  names  containing
+              unusual  characters  like newlines.  This option can be used
+              with commands like find -print0, perl -0, sort -z, and xargs
+              -0  to process arbitrary file names, even those that contain
+              newline characters.
+   Context Line Control
+       -A NUM, --after-context=NUM
+              Print NUM lines of trailing context  after  matching  lines.
+              Places  a  line  containing  a  group separator (--) between
+              contiguous   groups   of   matches.    With   the   -o    or
+              --only-matching  option, this has no effect and a warning is
+              given.
+       -B NUM, --before-context=NUM
+              Print NUM lines of leading context  before  matching  lines.
+              Places  a  line  containing  a  group separator (--) between
+              contiguous   groups   of   matches.    With   the   -o    or
+              --only-matching  option, this has no effect and a warning is
+              given.
+       -C NUM, -NUM, --context=NUM
+              Print NUM lines of output context.  Places a line containing
+              a group separator (--) between contiguous groups of matches.
+              With the -o or --only-matching option, this  has  no  effect
+              and a warning is given.
+       --group-separator=SEP
+              When  -A,  -B,  or  -C  are  in use, print SEP instead of --
+              between groups of lines.
+       --no-group-separator
+              When -A, -B, or -C are in use,  do  not  print  a  separator
+              between groups of lines.
+   File and Directory Selection
+       -a, --text
+              Process a binary file as if it were text; this is equivalent
+              to the --binary-files=text option.
+       --binary-files=TYPE
+              If a file's data or metadata indicate that the file contains
+              binary data, assume that the file is of type TYPE.  Non-text
+              bytes indicate binary data; these are  either  output  bytes
+              that  are improperly encoded for the current locale, or null
+              input bytes when the -z option is not given.
+              By default, TYPE is binary, and grep suppresses output after
+              null  input binary data is discovered, and suppresses output
+              lines that  contain  improperly  encoded  data.   When  some
+              output  is  suppressed,  grep follows any output with a one-
+              line message saying that a binary file matches.
+              If TYPE is without-match, when  grep  discovers  null  input
+              binary  data  it  assumes that the rest of the file does not
+              match; this is equivalent to the -I option.
+              If TYPE is text, grep processes a binary file as if it  were
+              text; this is equivalent to the -a option.
+              When  type  is binary, grep may treat non-text bytes as line
+              terminators even without the -z option.  This means choosing
+              binary  versus  text  can affect whether a pattern matches a
+              file.  For example, when type is binary the pattern q$ might
+              match  q  immediately  followed  by a null byte, even though
+              this is not matched when type  is  text.   Conversely,  when
+              type is binary the pattern . (period) might not match a null
+              byte.
+              Warning: The -a option might output  binary  garbage,  which
+              can  have nasty side effects if the output is a terminal and
+              if the terminal driver interprets some of  it  as  commands.
+              On  the  other hand, when reading files whose text encodings
+              are unknown,  it  can  be  helpful  to  use  -a  or  to  set
+              LC_ALL='C' in the environment, in order to find more matches
+              even if the matches are unsafe for direct display.
+       -D ACTION, --devices=ACTION
+              If an input file is a device, FIFO or socket, use ACTION  to
+              process  it.   By  default, ACTION is read, which means that
+              devices are read just as if they were  ordinary  files.   If
+              ACTION is skip, devices are silently skipped.
+       -d ACTION, --directories=ACTION
+              If  an  input file is a directory, use ACTION to process it.
+              By default, ACTION is read, i.e., read directories  just  as
+              if  they  were  ordinary files.  If ACTION is skip, silently
+              skip directories.  If ACTION  is  recurse,  read  all  files
+              under  each directory, recursively, following symbolic links
+              only if they are on the command line.  This is equivalent to
+              the -r option.
+       --exclude=GLOB
+              Skip  any  command-line file with a name suffix that matches
+              the pattern GLOB, using wildcard matching; a name suffix  is
+              either the whole name, or a trailing part that starts with a
+              non-slash character immediately after a  slash  (/)  in  the
+              name.   When  searching  recursively, skip any subfile whose
+              base name matches GLOB; the base name is the part after  the
+              last slash.  A pattern can use *, ?, and [...] as wildcards,
+              and \ to quote a wildcard or backslash character literally.
+       --exclude-from=FILE
+              Skip files whose base name  matches  any  of  the  file-name
+              globs  read  from FILE (using wildcard matching as described
+              under --exclude).
+       --exclude-dir=GLOB
+              Skip any command-line directory  with  a  name  suffix  that
+              matches  the pattern GLOB.  When searching recursively, skip
+              any subdirectory whose base name matches GLOB.   Ignore  any
+              redundant trailing slashes in GLOB.
+       -I     Process  a  binary  file  as  if it did not contain matching
+              data; this is equivalent to the --binary-files=without-match
+       --include=GLOB
+              Search  only  files  whose  base  name  matches  GLOB (using
+              wildcard  matching  as  described  under   --exclude).    If
+              contradictory --include and --exclude options are given, the
+              last matching  one  wins.   If  no  --include  or  --exclude
+              options  match,  a  file  is  included unless the first such
+              option is --include.
+       -r, --recursive
+              Read all files under each directory, recursively,  following
+              symbolic  links  only if they are on the command line.  Note
+              that if no file  operand  is  given,  B<grep>  searches  the
+              working  directory.   This  is  equivalent to the -d recurse
+       -R, --dereference-recursive
+              Read all files under each  directory,  recursively.   Follow
+              all symbolic links, unlike -r.
+   Other Options
+       --line-buffered
+              Use  line buffering on output.  This can cause a performance
+              penalty.
+              Treat the file(s) as binary.  By default, under  MS-DOS  and
+              MS-Windows, grep guesses whether a file is text or binary as
+              described for the --binary-files option.   If  grep  decides
+              the  file  is  a text file, it strips the CR characters from
+              the original file contents (to make regular expressions with
+              ^  and  $  work  correctly).   Specifying  -U overrules this
+              guesswork, causing all files to be read and  passed  to  the
+              matching mechanism verbatim; if the file is a text file with
+              CR/LF pairs at the end of each line, this  will  cause  some
+              regular  expressions  to fail.  This option has no effect on
+              platforms other than MS-DOS and MS-Windows.
+              Treat input and output data  as  sequences  of  lines,  each
+              terminated  by a zero byte (the ASCII NUL character) instead
+              of a newline.  Like the -Z or --null option, this option can
+              be used with commands like sort -z to process arbitrary file
+              names.
+REGULAR EXPRESSIONS
+       A regular expression is a pattern that describes a set of  strings.
+       Regular  expressions  are  constructed  analogously  to  arithmetic
+       expressions,  by  using  various  operators  to   combine   smaller
+       expressions.
+       grep  understands  three  different  versions of regular expression
+       syntax: “basic” (BRE), “extended” (ERE) and “perl” (PCRE).  In  GNU
+       grep  there  is  no  difference  in available functionality between
+       basic and  extended  syntaxes.   In  other  implementations,  basic
+       regular  expressions  are less powerful.  The following description
+       applies to extended  regular  expressions;  differences  for  basic
+       regular  expressions  are  summarized  afterwards.  Perl-compatible
+       regular  expressions  give  additional   functionality,   and   are
+       documented in B<pcresyntax>(3) and B<pcrepattern>(3), but work only
+       if PCRE support is enabled.
+       The fundamental building blocks are the  regular  expressions  that
+       match  a  single character.  Most characters, including all letters
+       and digits, are regular expressions  that  match  themselves.   Any
+       meta-character  with  special meaning may be quoted by preceding it
+       The period . matches  any  single  character.   It  is  unspecified
+       whether it matches an encoding error.
+   Character Classes and Bracket Expressions
+       A  bracket  expression is a list of characters enclosed by [ and ].
+       It matches any  single  character  in  that  list.   If  the  first
+       character  of the list is the caret ^ then it matches any character
+       not in the list; it is unspecified whether it matches  an  encoding
+       error.   For  example,  the regular expression [0123456789] matches
+       any single digit.
+       Within a bracket expression, a range  expression  consists  of  two
+       characters  separated by a hyphen.  It matches any single character
+       that  sorts  between  the  two  characters,  inclusive,  using  the
+       locale's collating sequence and character set.  For example, in the
+       default C locale, [a-d] is equivalent to [abcd].  Many locales sort
+       characters  in  dictionary  order,  and  in  these locales [a-d] is
+       typically not equivalent to  [abcd];  it  might  be  equivalent  to
+       [aBbCcDd],  for  example.  To obtain the traditional interpretation
+       of bracket expressions, you can use the C  locale  by  setting  the
+       LC_ALL environment variable to the value C.
+       Finally,  certain named classes of characters are predefined within
+       bracket expressions, as follows.  Their names are self explanatory,
+       and they are [:alnum:], [:alpha:], [:blank:], [:cntrl:], [:digit:],
+       [:graph:], [:lower:], [:print:], [:punct:],  [:space:],  [:upper:],
+       and [:xdigit:].  For example, [[:alnum:]] means the character class
+       of numbers and letters in the current locale.  In the C locale  and
+       ASCII  character  set  encoding,  this  is the same as [0-9A-Za-z].
+       (Note that the brackets in  these  class  names  are  part  of  the
+       symbolic  names,  and  must be included in addition to the brackets
+       delimiting the  bracket  expression.)   Most  meta-characters  lose
+       their  special  meaning  inside  bracket expressions.  To include a
+       literal ] place it first in the  list.   Similarly,  to  include  a
+       literal  ^  place  it  anywhere  but  first.  Finally, to include a
+       literal - place it last.
+       The caret  ^  and  the  dollar  sign  $  are  meta-characters  that
+       respectively  match  the empty string at the beginning and end of a
+       line.
+   The Backslash Character and Special Expressions
+       The symbols \< and \> respectively match the empty  string  at  the
+       beginning  and  end  of  a  word.   The symbol \b matches the empty
+       string at the edge of a word,  and  \B  matches  the  empty  string
+       provided  it's  not  at  the  edge  of  a word.  The symbol \w is a
+   Repetition
+       A regular expression may be followed by one of  several  repetition
+       operators:
+       ?      The preceding item is optional and matched at most once.
+       *      The preceding item will be matched zero or more times.
+       +      The preceding item will be matched one or more times.
+       {n}    The preceding item is matched exactly n times.
+       {n,}   The preceding item is matched n or more times.
+       {,m}   The  preceding  item  is matched at most m times.  This is a
+              GNU extension.
+       {n,m}  The preceding item is matched at least n times, but not more
+              than m times.
+   Concatenation
+       Two  regular expressions may be concatenated; the resulting regular
+       expression  matches  any  string  formed   by   concatenating   two
+       substrings that respectively match the concatenated expressions.
+   Alternation
+       Two  regular expressions may be joined by the infix operator |; the
+       resulting regular expression matches  any  string  matching  either
+       alternate expression.
+   Precedence
+       Repetition takes precedence over concatenation, which in turn takes
+       precedence over alternation.  A whole expression may be enclosed in
+       parentheses   to   override  these  precedence  rules  and  form  a
+       subexpression.
+   Back-references and Subexpressions
+       The back-reference \n, where n  is  a  single  digit,  matches  the
+       substring previously matched by the nth parenthesized subexpression
+       of the regular expression.
+   Basic vs Extended Regular Expressions
+       In basic regular expressions the meta-characters ?, +, {, |, (, and
+       )  lose their special meaning; instead use the backslashed versions
+EXIT STATUS
+       Normally the exit status is 0 if a line is selected, 1 if no  lines
+       were  selected,  and 2 if an error occurred.  However, if the -q or
+       --quiet or --silent is used and a line is selected, the exit status
+       is 0 even if an error occurred.
+ENVIRONMENT
+       The  behavior  of  grep  is  affected  by the following environment
+       variables.
+       The locale for category LC_foo is specified by examining the  three
+       environment  variables  LC_ALL,  LC_foo,  LANG, in that order.  The
+       first of these variables that is set  specifies  the  locale.   For
+       example,  if  LC_ALL  is  not set, but LC_MESSAGES is set to pt_BR,
+       then the Brazilian Portuguese locale is used  for  the  LC_MESSAGES
+       category.   The  C  locale  is  used  if  none of these environment
+       variables are set, if the locale catalog is not  installed,  or  if
+       grep  was  not  compiled with national language support (NLS).  The
+       shell command locale -a lists locales that are currently available.
+       GREP_COLOR
+              This variable specifies the color used to highlight  matched
+              (non-empty) text.  It is deprecated in favor of GREP_COLORS,
+              but still supported.  The mt, ms,  and  mc  capabilities  of
+              GREP_COLORS  have priority over it.  It can only specify the
+              color used to highlight the matching non-empty text  in  any
+              matching  line  (a  selected  line  when the -v command-line
+              option is omitted, or a context line when -v is  specified).
+              The default is 01;31, which means a bold red foreground text
+              on the terminal's default background.
+       GREP_COLORS
+              Specifies the colors and other attributes used to  highlight
+              various parts of the output.  Its value is a colon-separated
+              list     of     capabilities      that      defaults      to
+              ms=01;31:mc=01;31:sl=:cx=:fn=35:ln=32:bn=32:se=36  with  the
+              rv  and  ne  boolean  capabilities  omitted  (i.e.,  false).
+              Supported capabilities are as follows.
+              sl=    SGR   substring   for  whole  selected  lines  (i.e.,
+                     matching lines when the  -v  command-line  option  is
+                     omitted, or non-matching lines when -v is specified).
+                     If however the  boolean  rv  capability  and  the  -v
+                     command-line option are both specified, it applies to
+                     context matching lines instead.  The default is empty
+                     (i.e., the terminal's default color pair).
+              cx=    SGR  substring  for  whole  context lines (i.e., non-
+                     matching lines when the  -v  command-line  option  is
+                     omitted, or matching lines when -v is specified).  If
+                     however the boolean rv capability and the -v command-
+                     line   option  are  both  specified,  it  applies  to
+                     selected non-matching lines instead.  The default  is
+                     empty (i.e., the terminal's default color pair).
+              rv     Boolean  value  that reverses (swaps) the meanings of
+                     the sl= and cx= capabilities when the -v command-line
+                     option is specified.  The default is false (i.e., the
+                     capability is omitted).
+                     SGR substring for  matching  non-empty  text  in  any
+                     matching  line  (i.e.,  a  selected  line when the -v
+                     command-line option is omitted,  or  a  context  line
+                     when -v is specified).  Setting this is equivalent to
+                     setting both ms= and mc= at once to the  same  value.
+                     The  default  is  a bold red text foreground over the
+                     current line background.
+                     SGR  substring  for  matching  non-empty  text  in  a
+                     selected  line.   (This  is  only  used  when  the -v
+                     command-line option is omitted.)  The effect  of  the
+                     sl=  (or  cx=  if  rv) capability remains active when
+                     this kicks in.   The  default  is  a  bold  red  text
+                     foreground over the current line background.
+                     SGR  substring  for  matching  non-empty  text  in  a
+                     context  line.   (This  is  only  used  when  the  -v
+                     command-line option is specified.)  The effect of the
+                     cx= (or sl= if rv)  capability  remains  active  when
+                     this  kicks  in.   The  default  is  a  bold red text
+                     foreground over the current line background.
+              fn=35  SGR substring for file names  prefixing  any  content
+                     line.   The default is a magenta text foreground over
+                     the terminal's default background.
+              ln=32  SGR substring for line numbers prefixing any  content
+                     line.   The  default  is a green text foreground over
+                     the terminal's default background.
+              bn=32  SGR substring for byte offsets prefixing any  content
+                     line.   The  default  is a green text foreground over
+                     the terminal's default background.
+              se=36  SGR  substring  for  separators  that  are   inserted
+                     between  selected  line  fields  (:), between context
+                     line fields, (-),  and  between  groups  of  adjacent
+                     lines  when  nonzero  context is specified (--).  The
+                     default is a cyan text foreground over the terminal's
+                     default background.
+              ne     Boolean  value  that  prevents clearing to the end of
+                     line using Erase in Line (EL) to Right  (\33[K)  each
+                     time  a  colorized  item  ends.   This  is  needed on
+                     terminals on  which  EL  is  not  supported.   It  is
+                     otherwise   useful   on   terminals   for  which  the
+                     back_color_erase (bce)  boolean  terminfo  capability
+                     does  not  apply, when the chosen highlight colors do
+                     not affect the background, or when EL is too slow  or
+                     causes too much flicker.  The default is false (i.e.,
+                     the capability is omitted).
+              Note that boolean capabilities have no =... part.  They  are
+              omitted  (i.e.,  false)  by  default  and  become  true when
+              specified.
+              See the  Select  Graphic  Rendition  (SGR)  section  in  the
+              documentation   of  the  text  terminal  that  is  used  for
+              permitted values and their meaning as character  attributes.
+              These    substring    values   are   integers   in   decimal
+              representation and  can  be  concatenated  with  semicolons.
+              grep takes care of assembling the result into a complete SGR
+              sequence (\33[...m).  Common values to concatenate include 1
+              for  bold,  4  for underline, 5 for blink, 7 for inverse, 39
+              for default  foreground  color,  30  to  37  for  foreground
+              colors, 90 to 97 for 16-color mode foreground colors, 38;5;0
+              to 38;5;255 for  88-color  and  256-color  modes  foreground
+              colors,  49  for  default  background  color,  40  to 47 for
+              background colors, 100 to 107 for 16-color  mode  background
+              modes background colors.
+       LC_ALL, LC_COLLATE, LANG
+              These  variables  specify  the  locale  for  the  LC_COLLATE
+              category,  which  determines  the collating sequence used to
+              interpret range expressions like [a-z].
+       LC_ALL, LC_CTYPE, LANG
+              These  variables  specify  the  locale  for   the   LC_CTYPE
+              category,  which  determines  the  type of characters, e.g.,
+              which  characters  are  whitespace.   This   category   also
+              determines  the character encoding, that is, whether text is
+              encoded in UTF-8, ASCII, or some other encoding.  In  the  C
+              or POSIX locale, all characters are encoded as a single byte
+              and every byte is a valid character.
+       LC_ALL, LC_MESSAGES, LANG
+              These variables  specify  the  locale  for  the  LC_MESSAGES
+              category,  which  determines the language that grep uses for
+              messages.   The  default  C  locale  uses  American  English
+              messages.
+       POSIXLY_CORRECT
+              If  set,  grep  behaves  as  POSIX requires; otherwise, grep
+              behaves more like other GNU programs.  POSIX  requires  that
+              options  that  follow  file  names  must  be treated as file
+              names; by default, such options are permuted to the front of
+              the  operand  list  and are treated as options.  Also, POSIX
+              requires  that  unrecognized   options   be   diagnosed   as
+              “illegal”, but since they are not really against the law the
+              default is to diagnose them as  “invalid”.   POSIXLY_CORRECT
+              also disables _N_GNU_nonoption_argv_flags_, described below.
+              (Here N is grep's numeric process ID.)  If the ith character
+              of this environment variable's value is 1, do  not  consider
+              the  ith operand of grep to be an option, even if it appears
+              to be one.  A shell can put this variable in the environment
+              for  each command it runs, specifying which operands are the
+              results of file name wildcard expansion and therefore should
+              not  be treated as options.  This behavior is available only
+              with the GNU C library, and only when POSIXLY_CORRECT is not
+              set.
+NOTES
+       This  man  page is maintained only fitfully; the full documentation
+       is often more up-to-date.
+       Copyright 1998-2000, 2002, 2005-2021 Free Software Foundation, Inc.
+       This is free software;  see  the  source  for  copying  conditions.
+       There is NO warranty; not even for MERCHANTABILITY or FITNESS FOR A
+       PARTICULAR PURPOSE.
+   Reporting Bugs
+       Email bug reports to the bug-reporting address  ⟨bug-grep@gnu.org⟩.
+       An  email archive ⟨https://lists.gnu.org/mailman/listinfo/bug-grep⟩
+       and                 a                  bug                  tracker
+       ⟨https://debbugs.gnu.org/cgi/pkgreport.cgi?package=grep⟩ are avail‐
+       able.
+       Large repetition counts in the {n,m} construct may  cause  grep  to
+       use lots of memory.  In addition, certain other obscure regular ex‐
+       pressions require exponential time and space, and may cause grep to
+       run out of memory.
+       Back-references are very slow, and may require exponential time.
+EXAMPLE
+       The following example outputs the location and contents of any line
+       containing “f” and ending in “.c”, within all files in the  current
+       directory  whose  names contain “g” and end in “.h”.  The -n option
+       outputs line numbers, the -- argument treats expansions of  “*g*.h”
+       starting  with  “-”  as  file names not options, and the empty file
+       /dev/null causes file names to be output even if only one file name
+       happens to be of the form “*g*.h”.
+         $ grep -n -- 'f.*\.c$' *g*.h /dev/null
+         argmatch.h:1:/* definitions and prototypes for argmatch.c
+       The  only line that matches is line 1 of argmatch.h.  Note that the
+       regular expression syntax used in  the  pattern  differs  from  the
+       globbing syntax that the shell uses to match file names.
+SEE ALSO
+   Regular Manual Pages
+       awk(1),   cmp(1),   diff(1),  find(1),  perl(1),  sed(1),  sort(1),
+       xargs(1), read(2),  pcre(3),  pcresyntax(3),  pcrepattern(3),  ter‐
+       minfo(5), glob(7), regex(7)
+   Full Documentation
+       A  complete  manual  ⟨https://www.gnu.org/software/grep/manual/⟩ is
+       available.  If the info and grep programs are properly installed at
+       your site, the command
+              info grep
+       should give you access to the complete manual.
+GNU grep 3.7                    2019-12-29                         GREP(1)
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma -e uma $e
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma -e uma e$
+grep: e$: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma -e uma $e
+LS(1)                          User Commands                         LS(1)
+       List  information  about  the  FILEs  (the current directory by de‐
+              '--block-size=M'; see SIZE format below
+              tion of file status information); with -l:  show  ctime  and
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -e mma -e rma -e lma -e uma $e
+LS(1)                                                                 User Commands                                                                LS(1)
+       List information about the FILEs (the current directory by default).  Sort entries alphabetically if none of -cftuvSUX nor --sort is specified.
+              with -l, scale sizes by SIZE when printing them; e.g., '--block-size=M'; see SIZE format below
+       -c     with  -lt:  sort  by, and show, ctime (time of last modification of file status information); with -l: show ctime and sort by name; other‐
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l, single-column -1, verbose -l, vertical -C
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -l     use a long listing format
+              when showing file information for a symbolic link, show information for the file the link references rather than for the link itself
+       -m     fill width with a comma separated list of entries
+       -o     like -l, but do not list group information
+              time/date format with -l; see TIME_STYLE below
+              output version information and exit
+       standard output is connected to a terminal.  The LS_COLORS environment variable can change the settings.  Use the dircolors command to set it.
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep mma |grep rma |grep lma |grep uma
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep mma |grep rma |grep lma |grep uma
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep -i mma |grep rma |grep lma |grep uma
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep mma |grep rma |grep lma |grep uma
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep mma
+LS(1)                          User Commands                         LS(1)
+              across -x, commas -m, horizontal -x, long -l,  single-column
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+       -m     fill width with a comma separated list of entries
+       ors command to set it.
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep {mma,rma,lma,uma}
+grep: rma: No such file or directory
+grep: lma: No such file or directory
+grep: uma: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma]
+LS(1)                          User Commands                         LS(1)
+       ls - list directory contents
+       ls [OPTION]... [FILE]...
+       List  information  about  the  FILEs  (the current directory by de‐
+       fault).  Sort entries  alphabetically  if  none  of  -cftuvSUX  nor
+       --sort is specified.
+       Mandatory arguments to long options are mandatory for short options
+       too.
+       -a, --all
+              do not ignore entries starting with .
+       -A, --almost-all
+              do not list implied . and ..
+       --author
+              with -l, print the author of each file
+       -b, --escape
+              print C-style escapes for nongraphic characters
+       --block-size=SIZE
+              with -l, scale sizes  by  SIZE  when  printing  them;  e.g.,
+              '--block-size=M'; see SIZE format below
+       -B, --ignore-backups
+              do not list implied entries ending with ~
+       -c     with  -lt:  sort by, and show, ctime (time of last modifica‐
+              tion of file status information); with -l:  show  ctime  and
+              sort by name; otherwise: sort by ctime, newest first
+       -C     list entries by columns
+       --color[=WHEN]
+              colorize  the output; WHEN can be 'always' (default if omit‐
+              ted), 'auto', or 'never'; more info below
+       -d, --directory
+              list directories themselves, not their contents
+       -D, --dired
+              generate output designed for Emacs' dired mode
+       -f     do not sort, enable -aU, disable -ls --color
+       -F, --classify
+              append indicator (one of */=>@|) to entries
+       --file-type
+              likewise, except do not append '*'
+       --format=WORD
+              across -x, commas -m, horizontal -x, long -l,  single-column
+              -1, verbose -l, vertical -C
+       --full-time
+              like -l --time-style=full-iso
+       -g     like -l, but do not list owner
+       --group-directories-first
+              group directories before files;
+              can  be  augmented  with  a  --sort  option,  but any use of
+              --sort=none (-U) disables grouping
+       -G, --no-group
+              in a long listing, don't print group names
+       -h, --human-readable
+              with -l and -s, print sizes like 1K 234M 2G etc.
+       --si   likewise, but use powers of 1000 not 1024
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+       --dereference-command-line-symlink-to-dir
+              follow each command line symbolic link
+              that points to a directory
+              do not list implied entries matching shell PATTERN (overrid‐
+              den by -a or -A)
+       --hyperlink[=WHEN]
+              hyperlink file names; WHEN can be 'always' (default if omit‐
+              ted), 'auto', or 'never'
+       --indicator-style=WORD
+              append indicator with style WORD to entry names:  none  (de‐
+              fault), slash (-p), file-type (--file-type), classify (-F)
+              print the index number of each file
+       -I, --ignore=PATTERN
+              do not list implied entries matching shell PATTERN
+              default  to  1024-byte blocks for disk usage; used only with
+              -s and per directory totals
+       -l     use a long listing format
+       -L, --dereference
+              when showing file information for a symbolic link, show  in‐
+              formation  for  the file the link references rather than for
+              the link itself
+       -m     fill width with a comma separated list of entries
+       -n, --numeric-uid-gid
+              like -l, but list numeric user and group IDs
+       -N, --literal
+              print entry names without quoting
+       -o     like -l, but do not list group information
+       -p, --indicator-style=slash
+              append / indicator to directories
+       -q, --hide-control-chars
+              print ? instead of nongraphic characters
+       --show-control-chars
+              show nongraphic characters as-is (the default,  unless  pro‐
+              gram is 'ls' and output is a terminal)
+       -Q, --quote-name
+              enclose entry names in double quotes
+       --quoting-style=WORD
+              use  quoting  style  WORD  for entry names: literal, locale,
+              shell, shell-always, shell-escape,  shell-escape-always,  c,
+              escape (overrides QUOTING_STYLE environment variable)
+       -r, --reverse
+              reverse order while sorting
+       -R, --recursive
+              list subdirectories recursively
+              print the allocated size of each file, in blocks
+       -S     sort by file size, largest first
+       --sort=WORD
+              sort  by  WORD  instead  of name: none (-U), size (-S), time
+              (-t), version (-v), extension (-X)
+       --time=WORD
+              change the default of using modification times; access  time
+              (-u):  atime,  access, use; change time (-c): ctime, status;
+              birth time: birth, creation;
+              with  -l,  WORD  determines  which  time   to   show;   with
+              --sort=time, sort by WORD (newest first)
+       --time-style=TIME_STYLE
+              time/date format with -l; see TIME_STYLE below
+       -t     sort by time, newest first; see --time
+       -T, --tabsize=COLS
+              assume tab stops at each COLS instead of 8
+       -u     with  -lt: sort by, and show, access time; with -l: show ac‐
+              cess time and sort by name; otherwise: sort by access  time,
+              newest first
+       -U     do not sort; list entries in directory order
+       -v     natural sort of (version) numbers within text
+              set output width to COLS.  0 means no limit
+       -x     list entries by lines instead of by columns
+       -X     sort alphabetically by entry extension
+              print any security context of each file
+       -1     list one file per line.  Avoid '\n' with -q or -b
+       --help display this help and exit
+       --version
+              output version information and exit
+       The  SIZE argument is an integer and optional unit (example: 10K is
+       10*1024).  Units are K,M,G,T,P,E,Z,Y (powers of 1024) or  KB,MB,...
+       (powers  of 1000).  Binary prefixes can be used, too: KiB=K, MiB=M,
+       and so on.
+       The TIME_STYLE argument can be full-iso, long-iso, iso, locale,  or
+       +FORMAT.  FORMAT is interpreted like in date(1).  If FORMAT is FOR‐
+       MAT1<newline>FORMAT2, then FORMAT1 applies to non-recent files  and
+       FORMAT2  to  recent files.  TIME_STYLE prefixed with 'posix-' takes
+       effect only outside the POSIX locale.  Also the TIME_STYLE environ‐
+       ment variable sets the default style to use.
+       Using  color  to distinguish file types is disabled both by default
+       and with --color=never.  With --color=auto, ls  emits  color  codes
+       only  when standard output is connected to a terminal.  The LS_COL‐
+       ORS environment variable can change the settings.  Use the  dircol‐
+       ors command to set it.
+   Exit status:
+       1      if minor problems (e.g., cannot access subdirectory),
+       2      if  serious  trouble (e.g., cannot access command-line argu‐
+              ment).
+       Written by Richard M. Stallman and David MacKenzie.
+       GNU  coreutils  online  help:   <https://www.gnu.org/software/core‐
+       utils/>
+       Report    any    translation   bugs   to   <https://translationpro‐
+       ject.org/team/>
+       Copyright © 2020 Free Software Foundation,  Inc.   License  GPLv3+:
+       GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.
+       This  is free software: you are free to change and redistribute it.
+       There is NO WARRANTY, to the extent permitted by law.
+       Full documentation <https://www.gnu.org/software/coreutils/ls>
+       or available locally via: info '(coreutils) ls invocation'
+GNU coreutils 8.32              August 2026                          LS(1)
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep $e
+Usage: grep [OPTION]... PATTERNS [FILE]...
+Try 'grep --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+       -Q, --quote-name
+       -r, --reverse
+       -R, --recursive
+              sort  by  WORD  instead  of name: none (-U), size (-S), time
+              change the default of using modification times; access  time
+       -t     sort by time, newest first; see --time
+              print any security context of each file
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n 2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ man herd
+No manual entry for herd
+unix-ex@DESKTOP-LRND6H7:~$ man head
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n -2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+       -Q, --quote-name
+       -r, --reverse
+       -R, --recursive
+              sort  by  WORD  instead  of name: none (-U), size (-S), time
+              change the default of using modification times; access  time
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n  -2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+       -Q, --quote-name
+       -r, --reverse
+       -R, --recursive
+              sort  by  WORD  instead  of name: none (-U), size (-S), time
+              change the default of using modification times; access  time
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n=-2>25A5008_Report3.txt
+head: invalid number of lines: ‘=-2’
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n -2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+       -Q, --quote-name
+       -r, --reverse
+       -R, --recursive
+              sort  by  WORD  instead  of name: none (-U), size (-S), time
+              change the default of using modification times; access  time
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n -2 >25A5008_Report3.txt
+]unix-ex@DESKTOP-LRND6H7:~$cat 25A5008_Report3.txt]
+cat: 25A5008_Report3.txt]: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+       -Q, --quote-name
+       -r, --reverse
+       -R, --recursive
+       -t     sort by time, newest first; see --time
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head -n >25A5008_Report3.txt
+head: option requires an argument -- 'n'
+Try 'head --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |head >25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              with -l, print the author of each file
+       -b, --escape
+              generate output designed for Emacs' dired mode
+       --file-type
+       --full-time
+       -h, --human-readable
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+              print the index number of each file
+       -L, --dereference
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |tail -n 2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+tail: option requires an argument -- 'n'
+Try 'tail --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man tail
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |tail -n=2>25A5008_Report3.txt
+tail: invalid number of lines: ‘=2’
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |tail -n 2>25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+tail: option requires an argument -- 'n'
+Try 'tail --help' for more information.
+unix-ex@DESKTOP-LRND6H7:~$ man ls |grep [mma.rma.lma.uma] |grep e$ |tail -n 2 >25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+              print any security context of each file
+       line>FORMAT2, then FORMAT1 applies to non-recent files and FORMAT2 to recent files.  TIME_STYLE prefixed with 'posix-' takes effect only  outside
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep [mrulu]ma | grep e$ | tail -n 2 >25
+A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ man ls | grep [mrul]ma | grep e$ | tail -n 2 >25A
+5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report3.txt
+       -H, --dereference-command-line
+              follow symbolic links listed on the command line
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3-2.txt
+an ls | grep [mrul]ma | grep e$ | tail -n 2 >25A
+5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat  25A5008_Report3-2.txt
+an ls | grep [mrul]ma | grep e$ | tail -n 2 >25A
+5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3-2.txt
+man ls | grep [mrul]ma | grep e$ | tail -n 2 >25A
+^C
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3-2.txt
+^C
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_Report3-2.txt
+man ls | grep [mrul]ma | grep e$ | tail -n 2 >25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat  25A5008_Report3-2.txt
+man ls | grep [mrul]ma | grep e$ | tail -n 2 >25A5008_Report3.txt
+unix-ex@DESKTOP-LRND6H7:~$ ls -al
+total 80
+drwxr-x--- 4 unix-ex unix-ex  4096 Nov 30 10:44 .
+drwxr-xr-x 3 root    root     4096 Dec 18  2023 ..
+-rw------- 1 unix-ex unix-ex   750 Nov 30 09:16 .bash_history
+drwx------ 2 unix-ex unix-ex  4096 Nov 10  2025 .cache
+-rw------- 1 unix-ex unix-ex    20 Nov 30 10:41 .lesshst
+-rw-r--r-- 1 unix-ex unix-ex     0 Nov 30 08:57 .motd_shown
+-rw-r--r-- 1 unix-ex unix-ex    23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex    20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex    66 Nov 30 10:45 25A5008_Report3-2.txt
+-rw-r--r-- 1 unix-ex unix-ex   101 Nov 30 10:43 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex    45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   609 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex   609 Nov 30 10:18 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex    58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 21238 Nov 30 09:35 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex  4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ cat > 25A5008_cmd-log.txt
