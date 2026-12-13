@@ -1,0 +1,2 @@
+       2      if serious trouble (e.g., cannot access command-line argument).
+       Written by Richard M. Stallman and David MacKenzie.
