@@ -1,0 +1,659 @@
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+Welcome to Ubuntu 22.04.3 LTS (GNU/Linux 6.18.58.1-microsoft-standard-WSL2 x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+
+ * Canonical Workshop gives developers fast, composable, reproducible, and
+   secure developer environments that are perfect for agentic workflows.
+
+   https://ubuntu.com/workshop
+
+2 updates could not be installed automatically. For more details,
+see /var/log/unattended-upgrades/unattended-upgrades.log
+
+This message is shown once a day. To disable it please create the
+/home/unix-ex/.hushlogin file.
+unix-ex@DESKTOP-LRND6H7:~$ sudo su -
+[sudo] password for unix-ex:
+Sorry, try again.
+[sudo] password for unix-ex:
+sudo: 1 incorrect password attempt
+unix-ex@DESKTOP-LRND6H7:~$ man cat
+unix-ex@DESKTOP-LRND6H7:~$ man cat >25A5008_Report5.txt
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report5.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report5.txt
+CAT(1)                         User Commands                         CAT(1)
+
+NAME
+       cat - concatenate files and print on the standard xxxxxx
+
+SYNOPSIS
+       cat [OPTION]... [FILE]...
+
+DESCRIPTION
+       Concatenate FILE(s) to standard xxxxxx.
+
+       With no FILE, or when FILE is -, read standard input.
+
+       -A, --show-all
+              equivalent to -vET
+
+       -b, --number-nonblank
+              number nonempty xxxxxx lines, overrides -n
+
+       -e     equivalent to -vE
+
+       -E, --show-ends
+              display $ at end of each line
+
+       -n, --number
+              number all xxxxxx lines
+
+       -s, --squeeze-blank
+              suppress repeated empty xxxxxx lines
+
+       -t     equivalent to -vT
+
+       -T, --show-tabs
+              display TAB characters as ^I
+
+       -u     (ignored)
+
+       -v, --show-nonprinting
+              use ^ and M- notation, except for LFD and TAB
+
+       --help display this help and exit
+
+       --version
+              xxxxxx version information and exit
+
+EXAMPLES
+       cat f - g
+              Output f's contents, then standard input, then g's contents.
+
+       cat    Copy standard input to standard xxxxxx.
+
+AUTHOR
+       Written by Torbjorn Granlund and Richard M. Stallman.
+
+REPORTING BUGS
+       GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+       Report    any    translation    bugs   to   <https://translationpro‐
+       ject.org/team/>
+
+COPYRIGHT
+       Copyright © 2020 Free Software Foundation, Inc.  License GPLv3+: GNU
+       GPL version 3 or later <https://gnu.org/licenses/gpl.html>.
+       This  is  free software: you are free to change and redistribute it.
+       There is NO WARRANTY, to the extent permitted by law.
+
+SEE ALSO
+       tac(1)
+
+       Full documentation <https://www.gnu.org/software/coreutils/cat>
+       or available locally via: info '(coreutils) cat invocation'
+
+GNU coreutils 8.32              August 2026                          CAT(1)
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report5.txt | grep -i output
+              Output f's contents, then standard input, then g's contents.
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report5.txt | grep output
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1='Today is'
+b1=`date`
+b2=5
+b3=0
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+
+[No write since last change]
+/bin/bash: line 1: q: command not found
+
+shell returned 127
+
+Press ENTER or type command to continue
+unix-ex@DESKTOP-LRND6H7:~$ mr 25A5008_Report6.sh
+Command 'mr' not found, but can be installed with:
+sudo apt install myrepos
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 176
+-rw-r--r-- 1 unix-ex unix-ex     23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex     20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex     66 Nov 30 10:45 25A5008_Report3-2.txt
+-rw-r--r-- 1 unix-ex unix-ex    101 Nov 30 10:43 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex     45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   1970 Dec  7 09:30 25A5008_Report5.txt
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 136853 Nov 30 10:48 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex   4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1 = 'Todya is';
+b1 = `data`;
+b2 = 5;
+b3 = 0;
+unix-ex@DESKTOP-LRND6H7:~$ echo a1
+a1
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ # ./25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ echo a1
+a1
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1 = 'Todya is';
+b1 = `data`;
+b2 = 5;
+b3 = 0;
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+-bash: ./25A5008_Report6.sh: Permission denied
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 180
+-rw-r--r-- 1 unix-ex unix-ex     23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex     20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex     66 Nov 30 10:45 25A5008_Report3-2.txt
+-rw-r--r-- 1 unix-ex unix-ex    101 Nov 30 10:43 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex     45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   1970 Dec  7 09:30 25A5008_Report5.txt
+-rw-r--r-- 1 unix-ex unix-ex     46 Dec  7 09:43 25A5008_Report6.sh
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 136853 Nov 30 10:48 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex   4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ chmod u+x 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+./25A5008_Report6.sh: line 1: a1: command not found
+./25A5008_Report6.sh: line 2: data: command not found
+./25A5008_Report6.sh: line 2: b1: command not found
+./25A5008_Report6.sh: line 3: b2: command not found
+./25A5008_Report6.sh: line 4: b3: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ !25A5008_Report6.sh
+cat > 25A5008_Reportl.txtA5008_Report6.sh
+^C
+unix-ex@DESKTOP-LRND6H7:~$ ! ./25A5008_Report6.sh
+./25A5008_Report6.sh: line 1: a1: command not found
+./25A5008_Report6.sh: line 2: data: command not found
+./25A5008_Report6.sh: line 2: b1: command not found
+./25A5008_Report6.sh: line 3: b2: command not found
+./25A5008_Report6.sh: line 4: b3: command not found
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh a1 b1
+./25A5008_Report6.sh: line 1: a1: command not found
+./25A5008_Report6.sh: line 2: data: command not found
+./25A5008_Report6.sh: line 2: b1: command not found
+./25A5008_Report6.sh: line 3: b2: command not found
+./25A5008_Report6.sh: line 4: b3: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1='Todya is';
+b1=`data`;
+b2=5;
+b3=0;
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1;
+
+unix-ex@DESKTOP-LRND6H7:~$ echo $b2
+
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Reportl.txtA5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1='Todya is';
+b1=`data`;
+b2=5;
+b3=0;
+unix-ex@DESKTOP-LRND6H7:~$ echo test
+test
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ echo $a1
+
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+-bash: ./25A5008_Report6.sh: Permission denied
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | gerp 25A5008_Report6.sh
+Command 'gerp' not found, did you mean:
+  command 'grep' from deb grep (3.7-1build1)
+Try: sudo apt install <deb name>
+unix-ex@DESKTOP-LRND6H7:~$ ls -l | grep 25A5008_Report6.sh
+-rw-r--r-- 1 unix-ex unix-ex    102 Dec  7 10:01 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ chomd u+x 25A5008_Report6.sh
+Command 'chomd' not found, did you mean:
+  command 'chmod' from deb coreutils (8.32-4.1ubuntu1.3)
+Try: sudo apt install <deb name>
+unix-ex@DESKTOP-LRND6H7:~$ chmod u+x 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+6
+Today is Mon Dec  7 10:03:21 JST 2026
+7
+./25A5008_Report6.sh: line 9: 5+0: command not found
+5 + 0 =
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+
+[No write since last change]
+/bin/bash: line 1: q: command not found
+
+shell returned 127
+
+Press ENTER or type command to continue
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+6
+Today is Mon Dec  7 10:04:58 JST 2026
+7
+./25A5008_Report6.sh: line 9: 5+0: command not found
+5 + 0 =
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+6
+Today is Mon Dec  7 10:05:48 JST 2026
+7
+5 + 0 = 5
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh > 25A5008_Report6.txt
+unix-ex@DESKTOP-LRND6H7:~$ cat 25A5008_Report6.sh
+a1='Today is';
+b1=`date`;
+b2=5;
+b3=0;
+
+echo 6;
+echo "$a1 $b1";
+echo 7;
+echo "$b2 + $b3 = $(($b2+$b3))";
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+6
+Today is Mon Dec  7 10:07:37 JST 2026
+7
+5 + 0 = 5
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report6.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh
+Today is Mon Dec  7 10:08:10 JST 2026
+5 + 0 = 5
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report6.sh > 25A5008_Report6.txt
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+-bash: ./25A5008_Report7.sh: Permission denied
+unix-ex@DESKTOP-LRND6H7:~$ chmod u+x 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+./25A5008_Report7.sh: line 4: 10: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 2: 10: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 1: =0: command not found
+./25A5008_Report7.sh: line 2: 10: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ls -l
+total 188
+-rw-r--r-- 1 unix-ex unix-ex     23 Nov 30 09:18 25A5008_Report1.txt
+-rw-r--r-- 1 unix-ex unix-ex     20 Nov 30 09:59 25A5008_Report2.txt
+-rw-r--r-- 1 unix-ex unix-ex     66 Nov 30 10:45 25A5008_Report3-2.txt
+-rw-r--r-- 1 unix-ex unix-ex    101 Nov 30 10:43 25A5008_Report3.txt
+-rw-r--r-- 1 unix-ex unix-ex     45 Nov 30 09:34 25A5008_Report3_2.txt
+-rw-r--r-- 1 unix-ex unix-ex   1970 Dec  7 09:30 25A5008_Report5.txt
+-rwxr--r-- 1 unix-ex unix-ex    108 Dec  7 10:08 25A5008_Report6.sh
+-rw-r--r-- 1 unix-ex unix-ex     48 Dec  7 10:08 25A5008_Report6.txt
+-rwxr--r-- 1 unix-ex unix-ex    159 Dec  7 10:19 25A5008_Report7.sh
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort0.txt
+-rw-r--r-- 1 unix-ex unix-ex    609 Nov 30 10:18 25A5008_Sort1.txt
+-rw-r--r-- 1 unix-ex unix-ex     58 Nov 30 10:10 25A5008_Sort1.txtsort
+-rw-r--r-- 1 unix-ex unix-ex 136853 Nov 30 10:48 25A5008_cmd-log.txt
+drwxr-xr-x 2 unix-ex unix-ex   4096 Nov 30 09:54 report3
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 1: =0: command not found
+./25A5008_Report7.sh: line 2: 10: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: 10: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: syntax error near unexpected token `;'
+./25A5008_Report7.sh: line 3: `while ;'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Input A?B?C?D?E?
+B
+B
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Input A?B?C?D?E?
+B
+B
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+E
+Input A?B?C?D?E?
+^Cunix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 9: syntax error near unexpected token `)'
+./25A5008_Report7.sh: line 9: `                 $n1=$($n1+1));; '
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Lose
+./25A5008_Report7.sh: line 9: 0=1: command not found
+Input A?B?C?D?E?
+E
+Lose
+./25A5008_Report7.sh: line 15: 0=1: command not found
+Input A?B?C?D?E?
+B
+B
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 10: syntax error near unexpected token `)'
+./25A5008_Report7.sh: line 10: `                "C") echo "Lose";'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: [10]:: command not found
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: [10]:: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: i: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: i: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: i: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: 10]:: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: 10:: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: 10]:: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: 10:: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: syntax error near unexpected token `+'
+./25A5008_Report7.sh: line 3: `for ((i=10;i<10;i++))+'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 3: syntax error near unexpected token `+'
+./25A5008_Report7.sh: line 3: `for ((i=10;i<10;i++))+'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 1: =0: command not found
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `                done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 18: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 18: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 12: syntax error near unexpected token `newline'
+./25A5008_Report7.sh: line 12: `        done'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Lose
+Input A?B?C?D?E?
+A
+Lose
+Input A?B?C?D?E?
+A
+Lose
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Lose
+Input A?B?C?D?E?
+B
+B
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+^[[A^C
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+B
+Win
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+C
+Input A?B?C?D?E?
+A
+Input A?B?C?D?E?
+B
+Win
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+./25A5008_Report7.sh: line 9: syntax error near unexpected token `)'
+./25A5008_Report7.sh: line 9: `                 "B") echo "Win";'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Input A?B?C?D?E?
+B
+Win
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+A
+Lose
+Input A?B?C?D?E?
+V
+Input A?B?C?D?E?
+B
+Win
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report7.sh
+Input A?B?C?D?E?
+D
+Lose
+Input A?B?C?D?E?
+E
+Lose
+Input A?B?C?D?E?
+C
+Lose
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+-bash: ./25A5008_Report8.sh: Permission denied
+unix-ex@DESKTOP-LRND6H7:~$ chmod u+x 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 8: syntax error near unexpected token `;'
+./25A5008_Report8.sh: line 8: `         then;'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 13: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 13: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 13: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 11: syntax error near unexpected token `;;'
+./25A5008_Report8.sh: line 11: `                        break;;'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 13: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 14: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 14: syntax error: unexpected end of file
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 3: syntax error: arithmetic expression required
+./25A5008_Report8.sh: line 3: syntax error: `((i=0 , i<3 ; i++))'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report7.sh
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+./25A5008_Report8.sh: line 3: syntax error: arithmetic expression required
+./25A5008_Report8.sh: line 3: syntax error: `((i=0 , i<3 ; i++))'
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+Input A?B?C?D?E?:
+A
+./25A5008_Report8.sh: line 7: [A=A]: command not found
+./25A5008_Report8.sh: line 7: [A=C]: command not found
+./25A5008_Report8.sh: line 7: [A=D]: command not found
+./25A5008_Report8.sh: line 7: [A=E]: command not found
+./25A5008_Report8.sh: line 9: [A=B]: command not found
+Input A?B?C?D?E?:
+C
+./25A5008_Report8.sh: line 7: [C=A]: command not found
+./25A5008_Report8.sh: line 7: [C=C]: command not found
+./25A5008_Report8.sh: line 7: [C=D]: command not found
+./25A5008_Report8.sh: line 7: [C=E]: command not found
+./25A5008_Report8.sh: line 9: [C=B]: command not found
+Input A?B?C?D?E?:
+V
+./25A5008_Report8.sh: line 7: [V=A]: command not found
+./25A5008_Report8.sh: line 7: [V=C]: command not found
+./25A5008_Report8.sh: line 7: [V=D]: command not found
+./25A5008_Report8.sh: line 7: [V=E]: command not found
+./25A5008_Report8.sh: line 9: [V=B]: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+Input A?B?C?D?E?:
+A
+./25A5008_Report8.sh: line 7: [A=A]: command not found
+./25A5008_Report8.sh: line 7: [A=C]: command not found
+./25A5008_Report8.sh: line 7: [A=D]: command not found
+./25A5008_Report8.sh: line 7: [A=E]: command not found
+./25A5008_Report8.sh: line 9: [A=B]: command not found
+Input A?B?C?D?E?:
+^[[A^[[A^C
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+Input A?B?C?D?E?:
+A
+./25A5008_Report8.sh: line 7: [A=C]: command not found
+./25A5008_Report8.sh: line 7: [A=E]: command not found
+./25A5008_Report8.sh: line 7: [A=A]: command not found
+./25A5008_Report8.sh: line 7: [A=D]: command not found
+./25A5008_Report8.sh: line 9: [A=B]: command not found
+Input A?B?C?D?E?:
+^[[A^[[A^C
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+Input A?B?C?D?E?:
+A
+./25A5008_Report8.sh: line 7: [A=A]: command not found
+./25A5008_Report8.sh: line 7: [A=C]: command not found
+./25A5008_Report8.sh: line 7: [A=D]: command not found
+./25A5008_Report8.sh: line 7: [A=E]: command not found
+./25A5008_Report8.sh: line 9: [A=B]: command not found
+Input A?B?C?D?E?:
+^[[A^[[A^C
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Report8.sh
+Input A?B?C?D?E?:
+A
+./25A5008_Report8.sh: line 7: A=A: command not found
+./25A5008_Report8.sh: line 7: A=C: command not found
+./25A5008_Report8.sh: line 7: A=D: command not found
+./25A5008_Report8.sh: line 7: A=E: command not found
+./25A5008_Report8.sh: line 9: [A=B]: command not found
+Input A?B?C?D?E?:
+^[[A^[[A^C
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Report8.sh
+unix-ex@DESKTOP-LRND6H7:~$ 25A5008_Var.sh
+25A5008_Var.sh: command not found
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Var.sh
+
+[No write since last change]
+/bin/bash: line 1: q: command not found
+
+shell returned 127
+
+Press ENTER or type command to continue
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Var.sh
+unix-ex@DESKTOP-LRND6H7:~$ rm 25A5008_Var.sh
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_datal.txt
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Varl.sh
+unix-ex@DESKTOP-LRND6H7:~$ chmod u+x 25A5008_Varl.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Varl.sh
+./25A5008_Varl.sh: line 1: /!bin/bash: No such file or directory
+awk: cmd. line:1: (FILENAME=25A5008_datal.txt FNR=8) fatal: division by zero attempted
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Varl.sh
+unix-ex@DESKTOP-LRND6H7:~$ ./25A5008_Varl.sh
+awk: cmd. line:1: (FILENAME=25A5008_datal.txt FNR=8) fatal: division by zero attempted
+unix-ex@DESKTOP-LRND6H7:~$ vi 25A5008_Varl.sh
+unix-ex@DESKTOP-LRND6H7:~$ awk -f 25A5008_Varl.sh av1.txt
+awk: fatal: cannot open file `av1.txt' for reading: No such file or directory
+unix-ex@DESKTOP-LRND6H7:~$
