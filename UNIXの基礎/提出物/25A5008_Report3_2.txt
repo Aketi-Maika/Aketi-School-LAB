@@ -1,1 +1,1 @@
-man ls | grep $e -e mma -e rma -e lma -e uma
+man ls | grep [mrul]ma | grep e$ | tail -n 2 >25A5008_Report3.txt
